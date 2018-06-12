@@ -14,7 +14,7 @@ We refer to each SABLE-wrapped GRUB2 menu entry as a SABLE-Enabled Configuration
 *  libtpms - https://github.com/stefanberger/libtpms
 *  swtpm - https://github.com/stefanberger/swtpm
 *  SABLE  - https://github.com/CriticalTechnologiesInc/SABLE
-*  Shell files (init_tpm.sh, resume_tpm.sh, qemu.sh, mount_ubuntu.sh, umount_ubuntu.sh)
+*  Shell files (included in the MediaFire link above)
 
 Recommend put all shell files within the same directory with your qemu disk image (which will be created at  a later step).
 
