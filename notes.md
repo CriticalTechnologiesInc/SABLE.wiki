@@ -14,4 +14,4 @@ TODO
 
 ## Configuring 40_custom on AMD/Intel
 
-![SABLE Menu entries](https://sable.critical.com/images/sable_menuentry.png)
+![SABLE Menu entries](https://sable.critical.com/images/sable_menuentry1.png)
